@@ -1,55 +1,97 @@
-# RigLab
+<div align="center">
 
-**Build a PC in 3D, then assemble it with your own hands.**
+<br>
 
-RigLab is a browser-based PC builder and assembly simulator. Pick parts, see what fits together, preview the finished rig in 3D, then put it together step by step: latch the CPU into its socket, seat the RAM, mount the cooler, route the cables, and run a simulated power-on self-test.
+# 🧩 RigLab
 
-### [Launch RigLab](https://importkaizen.github.io/buildapc/)
+### Build a PC in 3D. Then assemble it with your own hands.
 
-## Features
+A browser-based PC builder and assembly simulator. Pick parts, check they fit, then latch the CPU, seat the RAM, mount the cooler and power it on.
 
-- **Large, searchable parts catalog** across eight categories (CPU, motherboard, memory, graphics card, storage, cooler, power supply and case), with brand and spec filters and price sorting.
-- **Compatibility checking.** Incompatible parts are hidden by default. Switch the filter off to see why a part conflicts, such as socket, memory type, radiator or GPU clearance, and power supply wattage.
-- **Interactive 3D preview.** Orbit, zoom, rotate individual parts, change the lighting or explode the build apart.
-- **Guided hands-on assembly.** Drag, hold and trace through each step, with on-screen guides, undo and restart. Steps change with your case and parts.
-- **Power-on self-test** at the end of the build.
-- **Saved builds.** Partial or finished parts lists are saved in your browser.
-- **Works offline.** The whole app is a single HTML file with no dependencies and no network requests.
+<br>
 
-## Getting started
+[![Launch RigLab](https://img.shields.io/badge/%E2%96%B6%20%20LAUNCH%20RIGLAB-8c65ff?style=for-the-badge)](https://importkaizen.github.io/buildapc/)
 
-**Online:** open the [live site](https://importkaizen.github.io/buildapc/).
+![Parts](https://img.shields.io/badge/parts-4%2C675-b8a1ff?style=flat-square&labelColor=15161b)
+![Categories](https://img.shields.io/badge/categories-8-b8a1ff?style=flat-square&labelColor=15161b)
+![Single file](https://img.shields.io/badge/single-HTML%20file-b8a1ff?style=flat-square&labelColor=15161b)
+![Dependencies](https://img.shields.io/badge/dependencies-none-b8a1ff?style=flat-square&labelColor=15161b)
+![Offline](https://img.shields.io/badge/works-offline-b8a1ff?style=flat-square&labelColor=15161b)
 
-**Offline:** download [`RigLab-Full.html`](RigLab-Full.html) and open it in any current browser. There is nothing to install or build.
+<br>
 
-Saves live in your browser's storage, so they stay on the device and address where you made them. Opening the file from disk and using the live site keep separate saves.
+<img src="assets/catalog.webp" alt="RigLab parts catalog with compatibility filtering and build summary" width="860">
 
-## How to use it
+</div>
 
-1. **Choose parts.** Start with the eight empty slots. Pick a category, filter or search, and press Add. The list advances to the next empty category.
-2. **Check fit.** Leave "Compatible only" on, or turn it off to see conflicts. Once every slot is full, inspect the build in 3D.
-3. **Assemble.** Press Start assembly and follow the guides: drag, hold and trace as prompted. Refocus resets the camera, Undo reverses one action, and Restart keeps your parts list.
-4. **Power on.** Finish the build and run the simulated self-test.
+<br>
+
+## ✨ What it does
+
+|  |  |
+|---|---|
+| 🔎 **Huge parts catalog** | 4,675 parts across CPU, motherboard, graphics card, memory, storage, cooler, power supply and case. Search, filter by brand or spec, and sort by price. |
+| ✅ **Compatibility checking** | Incompatible parts are hidden by default. Switch the filter off to see conflicts like socket, memory type, radiator or GPU clearance, and power supply wattage. |
+| 🧊 **Interactive 3D** | Orbit, zoom and rotate any part. Change the lighting, or explode a finished build apart. |
+| 🛠️ **Hands-on assembly** | Drag, hold and trace through every step, with on-screen guides and undo. Steps adapt to your case and parts. |
+| ⚡ **Power-on self-test** | Finish the build and boot it in a simulated POST. |
+| 💾 **Saved builds** | Keep partial or finished parts lists right in your browser. |
+
+<br>
+
+<div align="center">
+<img src="assets/inspect.webp" alt="Inspecting a Ryzen 7 9800X3D in the 3D viewer" width="860">
+<br>
+<sub>Select any part to inspect it in 3D before you add it.</sub>
+</div>
+
+<br>
+
+## 🚀 Get started
+
+**Online.** Open the [live site](https://importkaizen.github.io/buildapc/).
+
+**Offline.** Download [`RigLab-Full.html`](RigLab-Full.html) and open it in any current browser. There is nothing to install and no build step. The app makes no network requests.
+
+> Saves are stored in your browser, so they stay on the device and address where you made them. The file on disk and the live site keep separate saves.
+
+<br>
+
+## 🎮 How it works
+
+| | Step | What you do |
+|:-:|---|---|
+| **1** | **Choose parts** | Fill eight slots. Pick a category, filter or search, and press Add. Leave *Compatible only* on, or turn it off to see why something conflicts. |
+| **2** | **Assemble** | Press *Start assembly* and follow the guides. Refocus resets the camera, Undo reverses one action, and Restart keeps your parts list. |
+| **3** | **Power on** | Complete the build and run the simulated self-test. |
 
 On a small screen, use the category tabs and the Build button.
 
-## Good to know
+<br>
 
-RigLab is a guided simulation, not an engineering tool. Torque, pressure, paste volume and cable paths are approximated, and the 3D models are simplified, original artwork rather than exact product replicas. Prices are illustrative USD figures, and the catalog is static, with no live pricing or inventory. Compatibility checks cover only RigLab's own catalog and don't model thermals, memory overclocking or electrical behavior.
+## ⚠️ Good to know
+
+RigLab is a guided simulation, not an engineering tool. Torque, pressure, paste volume and cable paths are approximated, and the 3D models are simplified, original artwork rather than exact product replicas. Prices are illustrative USD figures from a static catalog, with no live pricing or inventory. Compatibility checks cover only RigLab's own catalog and don't model thermals, memory overclocking or electrical behavior.
 
 For a real build, follow the manuals for your exact components. Sockets, brackets, headers and cables differ between products, and the connectors shown here are schematic. Only use cables approved for your specific power supply.
 
-## Deployment
+<br>
+
+## 🔄 Deployment
 
 A GitHub Actions workflow publishes the site to GitHub Pages on every push to `main`, serving `RigLab-Full.html` as the home page. To update the app, replace `RigLab-Full.html` and push.
 
-## Credits
+<br>
+
+## 🙏 Credits
 
 - Additional catalog records are adapted from the [PC Part Dataset](https://github.com/docyx/pc-part-dataset) (23 July 2025) by Doc Oliver, used under the MIT License. The original data was collected from PCPartPicker. Model profiles and simulated values are RigLab additions. No endorsement or live pricing is implied. The full license text is in the source of `RigLab-Full.html`.
 - The category workflow follows the [PCPartPicker builder](https://pcpartpicker.com/list/).
 
 <details>
-<summary>Assembly and specification references</summary>
+<summary><b>📚 Assembly and specification references</b></summary>
+
+<br>
 
 **Assembly**
 
