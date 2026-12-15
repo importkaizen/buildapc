@@ -1,52 +1,57 @@
 # RigLab
 
-RigLab is a client-side 3D PC configuration and assembly simulator. Pick parts from a searchable, filterable catalog, check compatibility, preview the build in 3D, then assemble it step by step and finish with a simulated power-on self-test.
+**Build a PC in 3D, then assemble it with your own hands.**
 
-**Live site:** https://importkaizen.github.io/buildapc/
+RigLab is a browser-based PC builder and assembly simulator. Pick parts, see what fits together, preview the finished rig in 3D, then put it together step by step: latch the CPU into its socket, seat the RAM, mount the cooler, route the cables, and run a simulated power-on self-test.
 
-## Run
+### [Launch RigLab](https://importkaizen.github.io/buildapc/)
 
-The whole app is one file, `RigLab-Full.html`. Scripts, styles and component images are bundled inside it.
+## Features
 
-- **Online:** open the live site above.
-- **Offline:** download `RigLab-Full.html` and open it in a current browser. No server, install or build step is needed.
+- **Large, searchable parts catalog** across eight categories (CPU, motherboard, memory, graphics card, storage, cooler, power supply and case), with brand and spec filters and price sorting.
+- **Compatibility checking.** Incompatible parts are hidden by default. Switch the filter off to see why a part conflicts, such as socket, memory type, radiator or GPU clearance, and power supply wattage.
+- **Interactive 3D preview.** Orbit, zoom, rotate individual parts, change the lighting or explode the build apart.
+- **Guided hands-on assembly.** Drag, hold and trace through each step, with on-screen guides, undo and restart. Steps change with your case and parts.
+- **Power-on self-test** at the end of the build.
+- **Saved builds.** Partial or finished parts lists are saved in your browser.
+- **Works offline.** The whole app is a single HTML file with no dependencies and no network requests.
 
-The app has no external dependencies and makes no network requests. Builds, settings and assembly progress are stored in your browser. Storage in file mode varies by browser, so for durable saves use the live site or another consistent web origin.
+## Getting started
+
+**Online:** open the [live site](https://importkaizen.github.io/buildapc/).
+
+**Offline:** download [`RigLab-Full.html`](RigLab-Full.html) and open it in any current browser. There is nothing to install or build.
+
+Saves live in your browser's storage, so they stay on the device and address where you made them. Opening the file from disk and using the live site keep separate saves.
+
+## How to use it
+
+1. **Choose parts.** Start with the eight empty slots. Pick a category, filter or search, and press Add. The list advances to the next empty category.
+2. **Check fit.** Leave "Compatible only" on, or turn it off to see conflicts. Once every slot is full, inspect the build in 3D.
+3. **Assemble.** Press Start assembly and follow the guides: drag, hold and trace as prompted. Refocus resets the camera, Undo reverses one action, and Restart keeps your parts list.
+4. **Power on.** Finish the build and run the simulated self-test.
+
+On a small screen, use the category tabs and the Build button.
+
+## Good to know
+
+RigLab is a guided simulation, not an engineering tool. Torque, pressure, paste volume and cable paths are approximated, and the 3D models are simplified, original artwork rather than exact product replicas. Prices are illustrative USD figures, and the catalog is static, with no live pricing or inventory. Compatibility checks cover only RigLab's own catalog and don't model thermals, memory overclocking or electrical behavior.
+
+For a real build, follow the manuals for your exact components. Sockets, brackets, headers and cables differ between products, and the connectors shown here are schematic. Only use cables approved for your specific power supply.
 
 ## Deployment
 
-A GitHub Actions workflow (`.github/workflows/static.yml`) publishes the site to GitHub Pages on every push to `main`. It serves `RigLab-Full.html` as the site's home page, and also at `/RigLab-Full.html`. To update the app, replace `RigLab-Full.html` and push.
-
-## Try it
-
-1. Begin with eight empty slots. Add a CPU or choose another category from the parts list. The selected row advances to the next empty category. On a small screen, use the category tabs and the Build button.
-2. Filter by brand or specification, search by model, and sort by price. Select the product name or image to rotate the individual component. Add selects it. The X in your parts list removes it. You can save a partial list.
-3. Compatible only is enabled by default. Turn it off to see conflicts, such as an AM4 CPU with DDR5 memory. When all slots are filled, review the 3D preview, explore lighting or use exploded view.
-4. Start assembly. Drag the lever tip away from its hook, then lift the arm. Lift the load plate if your socket has one. Rotate the loose processor clockwise to match the corner triangles. Drag it onto the socket and hold until the ring fills. Close and latch the socket.
-5. Spread the indicated DIMM latches. Drag a module from the tray. To seat it, drag from one end to the other and keep holding. Access the M.2 slot before installing the cooler. The retaining hardware varies with the board profile.
-6. Trace the screw circle in the indicated direction. Cooler fasteners use alternating passes. For paste, hold and release in the green band. Factory-compound kits skip dispensing.
-7. Fit the standoffs and fasten the board. The sequence changes with chassis layout. With a modular supply, select and attach each cable in the PSU close-up first. Drag each lead from the tray and press its connector home. Incorrect cables give feedback. Remove the slot covers, fit and wire the GPU, then refit the panels.
-8. Use Refocus to restore the current view. Drag elsewhere to orbit and scroll or pinch to zoom. Guides on/off changes the overlay. Undo reverses one action. Restart retains the parts list. The final stage simulates a power-on self-test.
-
-Saves record the last completed action.
-
-## Fidelity and constraints
-
-This is a guided simulation. The workbench evaluates cursor position, direction, angular travel and hold duration. Torque, pressure, paste volume and collision forces are approximated. Cable paths and component angles are constrained. Actions have a fixed order for each profile.
-
-The geometry is original, dimension-guided artwork. Product names identify the modeled references. Visual styling, fasteners, cable paths, hidden internals and mounting details are simplified. CPU and memory speed labels are advertised figures. The simulation assumes appropriate firmware, memory profiles and mounting hardware. Power estimates combine a CPU reference wattage, GPU board power and an allowance for other components, and the recommended minimum PSU rating is checked separately. Prices are illustrative USD amounts. The app does not emulate firmware, software execution, frame rates, thermal performance, exact cable tolerances or electrical behavior. Its compatibility checks are scoped to its own catalog.
-
-## Catalog scope
-
-The eight hardware categories follow the [PCPartPicker builder](https://pcpartpicker.com/list/) workflow. The catalog uses static entries and estimates. It does not synchronize PCPartPicker prices or inventory. Thermal compatibility, memory overclocking and cable routing are not verified. Air coolers assume compatible mounting hardware. Optional peripherals and software are outside the assembly sequence.
-
-Use the manuals for your exact real-world components. Socket and latch geometry, board revision, retention clips, cooler brackets, mounting sequence, panel layout, PSU ports and header positions may differ. The illustrated connectors are schematic and do not define electrical pinouts. Only use cables approved for the specific power supply.
+A GitHub Actions workflow publishes the site to GitHub Pages on every push to `main`, serving `RigLab-Full.html` as the home page. To update the app, replace `RigLab-Full.html` and push.
 
 ## Credits
 
-Additional catalog records are adapted from the [PC Part Dataset](https://github.com/docyx/pc-part-dataset) (23 July 2025) by Doc Oliver, used under the MIT License. The original data was collected from PCPartPicker. Model profiles and simulated values are RigLab additions. No endorsement or live pricing is implied. The full license text is included in the source of `RigLab-Full.html`.
+- Additional catalog records are adapted from the [PC Part Dataset](https://github.com/docyx/pc-part-dataset) (23 July 2025) by Doc Oliver, used under the MIT License. The original data was collected from PCPartPicker. Model profiles and simulated values are RigLab additions. No endorsement or live pricing is implied. The full license text is in the source of `RigLab-Full.html`.
+- The category workflow follows the [PCPartPicker builder](https://pcpartpicker.com/list/).
 
-## Assembly references
+<details>
+<summary>Assembly and specification references</summary>
+
+**Assembly**
 
 - [ASUS processor installation](https://www.asus.com/uk/support/faq/1047659/)
 - [MSI MAG B650 Tomahawk WiFi manual](https://download-2.msi.com/archive/mnu_exe/mb/MAGB650TOMAHAWKWIFI.pdf)
@@ -54,7 +59,7 @@ Additional catalog records are adapted from the [PC Part Dataset](https://github
 - [Noctua NH-D15S installation manual](https://noctua.at/pub/media/blfa_files/manual/noctua_nh_d15s_manual_en_web_v2.pdf)
 - [NZXT Kraken Elite manual](https://cdn-g.nzxt.com/dl/1682007785-cooling_kraken-elite_digital-manual_en_230221.pdf)
 
-## Reference specifications
+**Specifications**
 
 - [NVIDIA GeForce comparison](https://www.nvidia.com/en-us/geforce/graphics-cards/compare/)
 - [Fractal North clearance](https://support.fractal-design.com/support/solutions/articles/4000189454-north-gpu-compatibility)
@@ -62,9 +67,9 @@ Additional catalog records are adapted from the [PC Part Dataset](https://github
 - [Corsair FRAME 4000D RS ARGB](https://www.corsair.com/ca/en/p/pc-cases/cc-9011296-ww/frame-4000d-rs-argb-modular-mid-tower-pc-case-cc-9011296-ww)
 - [Gigabyte Radeon RX 9070 XT Gaming OC](https://www.gigabyte.com/au/Graphics-Card/GV-R9070XTGAMING-OC-16GD/sp)
 - [MSI Z890 Tomahawk](https://www.msi.com/Motherboard/MAG-Z890-TOMAHAWK-WIFI/Specification)
-- [H9 Flow 2023 clearances](https://support.nzxt.com/hc/en-us/articles/37840024628891-H9-2023-Series-Specs)
-- [H5 Flow 2024 radiator support](https://support.nzxt.com/hc/en-us/articles/47060012674203-What-radiator-sizes-does-the-H5-Flow-2024-support)
-- [H5 Flow GPU clearance](https://nzxt.com/en-intl/products/h5-flow)
+- [NZXT H9 Flow 2023 clearances](https://support.nzxt.com/hc/en-us/articles/37840024628891-H9-2023-Series-Specs)
+- [NZXT H5 Flow 2024 radiator support](https://support.nzxt.com/hc/en-us/articles/47060012674203-What-radiator-sizes-does-the-H5-Flow-2024-support)
+- [NZXT H5 Flow GPU clearance](https://nzxt.com/en-intl/products/h5-flow)
 - [MSI MAG B650 Tomahawk WiFi](https://www.msi.com/Motherboard/MAG-B650-TOMAHAWK-WIFI/Specification)
 - [MSI MAG Z790 Tomahawk WiFi](https://www.msi.com/Motherboard/MAG-Z790-TOMAHAWK-WIFI/Specification)
 - [MSI MAG Z790 Tomahawk WiFi DDR4](https://www.msi.com/Motherboard/MAG-Z790-TOMAHAWK-WIFI-DDR4/Specification)
@@ -74,3 +79,5 @@ Additional catalog records are adapted from the [PC Part Dataset](https://github
 - [GeForce RTX 4070 family](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4070-family/)
 - [GeForce RTX 4080 family](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4080-family/)
 - [GeForce RTX 4090](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/)
+
+</details>
