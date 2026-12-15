@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0e0f13">
+<title>RigLab — 3D PC Builder</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="logo"><svg width="36" height="38" viewBox="0 0 36 38" fill="none" aria-hidden="true"><path fill="#b398ff" d="M18 0 34 9 28.6 12 18 6 7.6 12 2 9z"/><path fill="#8963ff" d="M2 12.3 7.3 15.3V26L18 32.2v5.7L2 28.8z"/><path fill="#ab89ff" d="M34 12.2 18 21.3v6.3l10.6-6.3v4.9L18 32.2v5.7l16-9.2z"/><path fill="#d1bdff" d="m18 9.2 8.2 4.7-8.2 4.7-8.1-4.7z"/></svg>RigLab</div>
+  <nav aria-label="Build stages"></nav>
+  <div id="actions"></div>
+</header>
+<section id="planner" hidden aria-label="Choose components">
+ <section class="catalog" aria-label="Part catalog">
+  <div id="catalogHead"></div>
+  <div id="results"></div>
+ </section>
+ <aside id="summary" aria-label="Your parts list"></aside>
+</section>
+<main hidden>
+ <section id="studio" aria-label="3D workbench">
+  <div class="dots"></div>
+  <div id="shadow"></div>
+  <canvas id="scene" tabindex="0" aria-label="PC model. Drag to rotate, scroll to zoom, or use the arrow and plus and minus keys."></canvas>
+  <canvas id="bloom" aria-hidden="true"></canvas>
+  <div id="hud"></div>
+  <div id="mode"></div>
+  <div id="guides" aria-hidden="true"></div>
+  <div id="tools"></div>
+  <div id="lighting" hidden></div>
+  <div id="ready"><div></div>Preparing workbench</div>
+ </section>
+ <aside id="panel" aria-label="Build controls"></aside>
+</main>
+<dialog id="modal" aria-labelledby="modalTitle"></dialog>
+<div id="toast" role="status"></div>
+<script type="module" src="app.js"></script>
+</body></html>
