@@ -12,7 +12,7 @@ A browser-based PC builder and assembly simulator. Pick parts, check they fit, t
 
 [![Launch RigLab](https://img.shields.io/badge/%E2%96%B6%20%20LAUNCH%20RIGLAB-8c65ff?style=for-the-badge)](https://importkaizen.github.io/buildapc/)
 
-![Parts](https://img.shields.io/badge/parts-4%2C675-b8a1ff?style=flat-square&labelColor=15161b)
+![Parts](https://img.shields.io/badge/parts-4%2C678-b8a1ff?style=flat-square&labelColor=15161b)
 ![Categories](https://img.shields.io/badge/categories-8-b8a1ff?style=flat-square&labelColor=15161b)
 ![Single file](https://img.shields.io/badge/single-HTML%20file-b8a1ff?style=flat-square&labelColor=15161b)
 ![Dependencies](https://img.shields.io/badge/dependencies-none-b8a1ff?style=flat-square&labelColor=15161b)
@@ -30,7 +30,7 @@ A browser-based PC builder and assembly simulator. Pick parts, check they fit, t
 
 |  |  |
 |---|---|
-| 🔎 **Huge parts catalog** | 4,675 parts across CPU, motherboard, graphics card, memory, storage, cooler, power supply and case. Search, filter by brand or spec, and sort by price. |
+| 🔎 **Huge parts catalog** | 4,678 parts across CPU, motherboard, graphics card, memory, storage, cooler, power supply and case. Search, filter by brand or spec, and sort by price. |
 | ✅ **Compatibility checking** | Incompatible parts are hidden by default. Switch the filter off to see conflicts like socket, memory type, radiator or GPU clearance, and power supply wattage. |
 | 🧊 **Interactive 3D** | Orbit, zoom and rotate any part. Change the lighting, or explode a finished build apart. |
 | 🛠️ **Hands-on assembly** | Drag, hold and trace through every step, with on-screen guides and undo. Steps adapt to your case and parts. |
